@@ -1,5 +1,5 @@
-[Inkscape]
+[Inkscape](Inkscape)
 
-[QCAD]
+[QCAD](QCAD)
 
-[FreeCAD]
+[FreeCAD](FreeCAD)
