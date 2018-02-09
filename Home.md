@@ -5,3 +5,5 @@
 [FreeCAD](FreeCAD)
 
 [OpenSCAD](OpenSCAD)
+
+[ЧПУ](CNC)
