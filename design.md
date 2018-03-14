@@ -1,0 +1,1 @@
+http://www.flexiblestream.org/Digital-Wood-Joints-001.php - варианты соединения дерева без клея
