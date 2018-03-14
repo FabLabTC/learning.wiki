@@ -7,3 +7,5 @@
 [OpenSCAD](OpenSCAD)
 
 [ЧПУ](CNC)
+
+[Дизайн](design)
