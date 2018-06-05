@@ -8,4 +8,6 @@
 
 [ЧПУ](CNC)
 
+[CAD лайфхаки](cad_tips_and_tricks)
+
 [Дизайн](design)
